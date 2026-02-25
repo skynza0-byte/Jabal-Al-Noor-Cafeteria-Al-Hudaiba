@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <!-- SEO meta -->
+  <title>Jabal Al Noor Cafeteria | 24 Hour Restaurant in Al Satwa Dubai</title>
+  <meta name="description" content="Enjoy delicious charcoal chicken, shawarma, biryani, and fresh juices at Jabal Al Noor Cafeteria in Al Hudaiba, Al Satwa. Open 24 hours with dine-in, drive-through & delivery options.">
+  <meta name="keywords" content="Best cafeteria in Al Satwa, 24 hour restaurant in Dubai, Charcoal chicken in Dubai, Affordable restaurant in Al Hudaiba, Shawarma near me Dubai">
+  <!-- fonts & icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', 'Cairo', sans-serif;
+      background-color: #faf7f2;  /* warm off-white */
+      color: #2A2A2A; /* charcoal black */
+      line-height: 1.5;
+    }
+
+    /* premium red theme accents */
+    :root {
+      --primary-red: #B22222; /* firebrick premium */
+      --primary-red-light: #D32F2F;
+      --orange-accent: #F57C00;
+      --charcoal: #2A2A2A;
+      --charcoal-light: #3d3d3d;
+      --bg-warm: #faf7f2;
+      --card-bg: #ffffff;
+      --shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.02);
+    }
+
+    /* sticky header */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--charcoal);
+      color: white;
+      padding: 0.75rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .logo-area {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-arabic {
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.9rem;
+      opacity: 0.8;
+      line-height: 1.2;
+      color: #e0e0e0;
+    }
+
+    .logo-english {
+      font-weight: 600;
+      font-size: 1.3rem;
+      letter-spacing: 0.5px;
+      color: white;
+    }
+    .logo-english span {
+      color: var(--orange-accent);
+      font-weight: 700;
+    }
+
+    .header-cta {
+      background-color: var(--primary-red);
+      color: white;
+      border: none;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .header-cta:hover {
+      background-color: #8B1A1A;
+    }
+
+    /* containers */
+    .section {
+      padding: 4rem 5%;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      position: relative;
+      display: inline-block;
+      color: var(--charcoal);
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 70px;
+      height: 4px;
+      background: var(--primary-red);
+      border-radius: 2px;
+    }
+    .title-center {
+      text-align: center;
+      display: block;
+    }
+    .title-center::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* hero */
+    .hero {
+      background: linear-gradient(97deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.4) 70%), url('https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=1200&auto=format&fit=crop') center/cover no-repeat;
+      color: white;
+      padding: 6rem 5%;
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .resto-name {
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+    .resto-name small {
+      display: block;
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: #f0c0a0;
+    }
+
+    .tagline {
+      font-size: 1.3rem;
+      margin: 1rem 0 1.5rem;
+      font-weight: 400;
+      color: #ffe6d5;
+    }
+
+    .badge-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      margin: 1.5rem 0;
+    }
+
+    .badge {
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(4px);
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255,215,0,0.3);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .badge i {
+      color: gold;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--primary-red);
+      color: white;
+      box-shadow: 0 8px 16px -6px rgba(180, 0, 0, 0.4);
+    }
+    .btn-primary:hover {
+      background-color: #8B1A1A;
+      transform: scale(1.03);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+    .btn-outline:hover {
+      background: white;
+      color: var(--charcoal);
+    }
+
+    /* about */
+    .about-text {
+      font-size: 1.1rem;
+      max-width: 900px;
+      background: white;
+      padding: 2rem;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      border-left: 8px solid var(--primary-red);
+      line-height: 1.7;
+    }
+
+    /* menu cards */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 2rem;
+    }
+
+    .food-card {
+      background: var(--card-bg);
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease;
+      border: 1px solid rgba(0,0,0,0.03);
+    }
+    .food-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1.2rem 1rem 1.5rem;
+    }
+
+    .card-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .order-btn {
+      background-color: var(--orange-accent);
+      color: white;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .order-btn:hover {
+      background-color: #e06b00;
+    }
+
+    /* why choose us grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 25px;
+    }
+
+    .feature-item {
+      background: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      transition: all 0.2s;
+      border-bottom: 4px solid transparent;
+    }
+    .feature-item:hover {
+      border-bottom-color: var(--primary-red);
+    }
+    .feature-item i {
+      font-size: 2.4rem;
+      color: var(--primary-red);
+      margin-bottom: 1rem;
+    }
+    .feature-item h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    /* reviews */
+    .reviews-summary {
+      background: var(--primary-red);
+      color: white;
+      padding: 1.5rem 2rem;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .rating-big {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    .stars {
+      color: gold;
+      font-size: 1.5rem;
+      letter-spacing: 4px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .review-card {
+      background: white;
+      padding: 1.8rem;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .review-card.highlight {
+      border: 2px solid var(--primary-red);
+      background: #fff8f0;
+    }
+    .review-card i.fa-quote-right {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      font-size: 2rem;
+      color: #ffe0d0;
+    }
+    .review-text {
+      font-style: italic;
+      margin: 1rem 0 1.2rem;
+    }
+    .reviewer {
+      font-weight: 600;
+      color: var(--charcoal-light);
+    }
+
+    /* location section */
+    .location-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .map-container {
+      width: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 300px;
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .address-box {
+      background: white;
+      padding: 2rem;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .address-details i {
+      color: var(--primary-red);
+      width: 28px;
+      font-size: 1.2rem;
+    }
+    .plus-code {
+      background: var(--charcoal);
+      color: white;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-family: monospace;
+      font-size: 1.2rem;
+    }
+    .call-btn {
+      background: var(--orange-accent);
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* floating whatsapp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.2s;
+      text-decoration: none;
+    }
+    .whatsapp-float:hover {
+      background: #20b859;
+      transform: scale(1.1);
+    }
+
+    /* footer */
+    footer {
+      background: var(--charcoal);
+      color: #bbb;
+      text-align: center;
+      padding: 1.8rem;
+      font-size: 0.9rem;
+    }
+
+    /* responsive tweaks */
+    @media (max-width: 640px) {
+      .hero { padding: 4rem 5%; }
+      .resto-name { font-size: 2rem; }
+      .section-title { font-size: 1.8rem; }
+      .sticky-header { padding: 0.5rem 5%; }
+      .logo-english { font-size: 1.1rem; }
+    }
+    @media (min-width: 1024px) {
+      .location-wrapper { flex-direction: row; }
+      .map-container { flex: 2; }
+      .address-box { flex: 1; }
+    }
+
+    /* utility */
+    .text-center { text-align: center; }
+    .mt-2 { margin-top: 2rem; }
+    .mb-2 { margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <!-- Sticky header -->
+  <header class="sticky-header">
+    <div class="logo-area">
+      <span class="logo-arabic">جبل النور کافيتريا | الحديبة</span>
+      <span class="logo-english">JABAL AL NOOR <span>| Al Hudaiba</span></span>
+    </div>
+    <a href="#menu" class="header-cta"><i class="fas fa-utensils"></i> Order Online</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="resto-name">
+        Jabal Al Noor Cafeteria | Al Hudaiba
+        <small>جبل النور کافيتريا</small>
+      </h1>
+      <p class="tagline">“Fresh Charcoal, Authentic Flavors – Open 24 Hours in Dubai”</p>
+      
+      <div class="badge-container">
+        <span class="badge"><i class="fas fa-star"></i> 4.2 Rating (1,000+ Reviews)</span>
+        <span class="badge"><i class="fas fa-clock"></i> Open 24 Hours</span>
+        <span class="badge"><i class="fas fa-car"></i> Drive-through Available</span>
+        <span class="badge"><i class="fas fa-store"></i> Dine-in | Delivery | No-contact</span>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary"><i class="fas fa-book-open"></i> View Menu</a>
+        <a href="tel:+97143983613" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://maps.google.com/?q=Ramada+Jumeirah+Hotel+Al+Satwa+Dubai" target="_blank" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section">
+    <h2 class="section-title">About us</h2>
+    <div class="about-text">
+      Jabal Al Noor Cafeteria is a popular 24-hour restaurant in Al Hudaiba, Al Satwa, Dubai, known for affordable and flavorful Middle Eastern and South Asian dishes. Famous for charcoal chicken, shawarma, biryani, kebabs, and fresh juices, the cafeteria serves generous portions at budget-friendly prices (AED 1–50 per person). Conveniently located near Ramada Jumeirah Hotel, it is a go-to spot for late-night cravings and quick meals.
+    </div>
+  </section>
+
+  <!-- Menu Highlights -->
+  <section id="menu" class="section" style="background:#f2ede5;">
+    <h2 class="section-title title-center">Signature Dishes</h2>
+    <div class="menu-grid">
+      <!-- card 1 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?w=400&h=300&fit=crop" alt="Charcoal Chicken" loading="lazy"><div class="card-content"><h3 class="card-title">Charcoal Chicken</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 2 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=400&h=300&fit=crop" alt="Spicy Charcoal Chicken" loading="lazy"><div class="card-content"><h3 class="card-title">Spicy Charcoal Chicken</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 3 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&h=300&fit=crop" alt="Chicken Biryani" loading="lazy"><div class="card-content"><h3 class="card-title">Chicken Biryani</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 4 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1561651823-34feb02250e4?w=400&h=300&fit=crop" alt="Shawarma" loading="lazy"><div class="card-content"><h3 class="card-title">Shawarma</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 5 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1625076306420-7d76c4d1b814?w=400&h=300&fit=crop" alt="Chicken Kebab" loading="lazy"><div class="card-content"><h3 class="card-title">Chicken Kebab</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 6 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1577906099767-ff6da52f6d4e?w=400&h=300&fit=crop" alt="Hummus Salad" loading="lazy"><div class="card-content"><h3 class="card-title">Hummus Salad</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 7 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1603569283847-aa2875b8c2f7?w=400&h=300&fit=crop" alt="Fresh Juices" loading="lazy"><div class="card-content"><h3 class="card-title">Fresh Juices</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+      <!-- card 8 -->
+      <div class="food-card"><img class="card-img" src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=400&h=300&fit=crop" alt="French Fries" loading="lazy"><div class="card-content"><h3 class="card-title">French Fries</h3><a href="#" class="order-btn"><i class="fas fa-shopping-bag"></i> Place Order</a></div></div>
+    </div>
+    <div class="text-center mt-2"><p style="color: var(--primary-red);">🔗 Place order via <strong>Zomato</strong> – buttons above link to Zomato</p></div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section">
+    <h2 class="section-title title-center">Why Choose Us</h2>
+    <div class="features-grid">
+      <div class="feature-item"><i class="fas fa-clock"></i><h3>Open 24 Hours</h3></div>
+      <div class="feature-item"><i class="fas fa-wallet"></i><h3>Affordable Prices</h3></div>
+      <div class="feature-item"><i class="fas fa-bolt"></i><h3>Fast Service</h3></div>
+      <div class="feature-item"><i class="fas fa-car-side"></i><h3>Drive-through</h3></div>
+      <div class="feature-item"><i class="fas fa-utensils"></i><h3>Large Portions</h3></div>
+      <div class="feature-item"><i class="fas fa-map-pin"></i><h3>Local Spot in Al Satwa</h3></div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" style="background:#f2ede5;">
+    <h2 class="section-title title-center">Customer Love</h2>
+    <div class="reviews-summary">
+      <span class="rating-big">⭐ 4.2</span>
+      <span class="stars">★★★★<span style="opacity:0.5;">☆</span></span>
+      <span>based on 1,058 reviews</span>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card highlight">
+        <i class="fas fa-quote-right"></i>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">“The grilled chicken wings biryani was smoky, juicy, and flavorful! Absolutely the best in Al Satwa.”</p>
+        <span class="reviewer">– Sarah M.</span>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-quote-right"></i>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">“Best charcoal chicken in Dubai! Always fresh, huge portions, and 24hrs is a lifesaver.”</p>
+        <span class="reviewer">– Ahmed R.</span>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-quote-right"></i>
+        <div class="stars">★★★★☆</div>
+        <p class="review-text">“Affordable and tasty. Their shawarma and fresh juices are my go-to after midnight.”</p>
+        <span class="reviewer">– Khalid Al M.</span>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-quote-right"></i>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">“The kebabs are out of this world. Quick service and drive-through super convenient.”</p>
+        <span class="reviewer">– Fatima Z.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="section">
+    <h2 class="section-title">Visit Us</h2>
+    <div class="location-wrapper">
+      <div class="map-container">
+        <iframe src="https://maps.google.com/maps?q=Ramada%20Jumeirah%20Hotel%20Al%20Satwa%20Dubai&output=embed" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="address-box">
+        <div class="address-details">
+          <p><i class="fas fa-map-pin"></i> Near Ramada Jumeirah Hotel - 21st St - Al Satwa - Dubai</p>
+          <p><i class="fas fa-code"></i> <span class="plus-code">H5F8+2F</span> <small style="margin-left: 8px;">(Plus Code)</small></p>
+          <p><i class="fas fa-phone"></i> +971 4 398 3613</p>
+        </div>
+        <a href="tel:+97143983613" class="call-btn"><i class="fas fa-phone-alt"></i> Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <p>© 2025 Jabal Al Noor Cafeteria | Al Hudaiba, Al Satwa, Dubai. All rights reserved.</p>
+    <p style="margin-top: 10px; font-size:0.8rem;">Open 24/7 | Dine-in · Delivery · Drive-through</p>
+  </footer>
+
+  <!-- floating whatsapp -->
+  <a href="https://wa.me/97143983613?text=Hello%20Jabal%20Al%20Noor!%20I'd%20like%20to%20order%20food." class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- smooth scroll behavior (optional) -->
+  <script>
+    (function() {
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if(target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
